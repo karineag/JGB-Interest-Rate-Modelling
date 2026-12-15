@@ -1,0 +1,32 @@
+# Shared typography and axes for notebook and report figures.
+font.family: serif
+font.serif: DejaVu Serif
+font.size: 9
+mathtext.fontset: dejavuserif
+# Okabe-Ito palette for maturity and regime comparisons.
+axes.prop_cycle: cycler('color', ['0072B2', 'E69F00', '009E73', 'CC79A7', 'D55E00'])
+axes.titlesize: 9
+axes.labelsize: 9
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.grid.axis: both
+axes.grid.which: major
+axes.axisbelow: True
+xtick.labelsize: 9
+ytick.labelsize: 9
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+grid.color: b0b0b0
+grid.alpha: 0.2
+grid.linewidth: 0.5
+grid.linestyle: -
+legend.fontsize: 8
+legend.frameon: False
+figure.figsize: 6, 2.85
+figure.titlesize: 10
+pdf.fonttype: 42
+ps.fonttype: 42

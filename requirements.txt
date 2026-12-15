@@ -1,0 +1,16 @@
+# Python 3.12; numerical ranges follow the environment used for the report.
+numpy>=2.0.2,<2.1
+pandas>=2.2.3,<2.3
+scipy>=1.14.1,<1.15
+matplotlib>=3.9.2,<3.10
+statsmodels>=0.14.4,<0.16
+scikit-learn>=1.5.2,<1.6
+
+# LaTeX table formatting
+Jinja2>=3.1.4,<4
+
+# Notebook environment and display
+ipython>=8.27,<9
+ipykernel>=6.29.5,<7
+matplotlib-inline>=0.1.7,<0.2
+jupyterlab>=4,<5
